@@ -1,0 +1,14 @@
+{
+  "slug": "HadamardGap",
+  "issue": "TuriMath/hadamard-gap-theorem#1",
+  "tier": 3,
+  "source": "Wikipedia, Hadamard gap theorem (Hadamard 1892; Titchmarsh, Theory of Functions, p. 223; Mordell's proof)",
+  "statement_provenance": "blind-double",
+  "verdict": "proved",
+  "attempts": {"formalize_rounds": 1, "equiv": 1, "prove": 1},
+  "mathlib_lemmas": ["FormalMultilinearSeries.summable_norm_mul_pow", "FormalMultilinearSeries.le_radius_of_bound", "FormalMultilinearSeries.le_radius_of_summable_norm", "DifferentiableOn.hasFPowerSeriesOnBall", "HasFPowerSeriesAt.eq_formalMultilinearSeries", "Complex.differentiableOn_tsum_of_summable_norm", "IsCompact.exists_thickening_subset_open", "thickening_closedBall", "summable_sigma_of_nonneg", "HasSum.sigma_of_hasSum", "Function.Injective.summable_iff", "Function.Injective.hasSum_iff", "add_pow"],
+  "calibration": false,
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "notes": "Mordell's proof: substitute z = zeta*w^q(1+w)/2 with (q+1)/q < lambda. Blocks of the transformed series are disjoint; F = f∘psi is holomorphic on a disc of radius 1+delta (compactness of the closed unit disc, thickening), its Cauchy power series is identified with the blocked series by uniqueness, and absolute convergence at real r>1 contradicts radius 1. Hardest part: the sigma-type rearrangement (blocked coefficients via Function.extend over an injective index) and the open-cover/compactness step."
+}

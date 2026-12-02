@@ -2,3 +2,4 @@
 import Theorems.HadamardGap.A
 import Theorems.HadamardGap.B
 import Theorems.HadamardGap.Equiv
+import Theorems.HadamardGap.Proof
