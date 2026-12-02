@@ -1,1 +1,4 @@
 # sha256  path. Statements locked after their A<->B PR merged. Lines are only ever added (scripts/gate.py, check 6).
+9f0120a1290fb4f81e42ecb0f0248e8a492f4ccd778f2b26992808ec3d2594ca  Theorems/HadamardGap/A.lean
+f1e0a87af337cfa4430f7335e1a509951813dc32c4e7d146b55345c3f98beb45  Theorems/HadamardGap/B.lean
+69eab040684e8f4275a94d66bd7020b014faedc5f1734cec17bc084970971ed1  Theorems/HadamardGap/Equiv.lean
